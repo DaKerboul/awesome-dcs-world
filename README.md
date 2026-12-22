@@ -85,7 +85,7 @@ DCS World ships with two permanently free aircraft and two free terrains, Caucas
 - [DCS World — E-Shop](https://www.digitalcombatsimulator.com/en/shop/) `[paid]` — Modules, terrains, campaigns, and bundles from ED
 - [DCS World — Texture Templates](https://www.digitalcombatsimulator.com/en/downloads/texture_templates/) — Official PSD/TGA paint kits for most aircraft
 - [DCS World — User Files](https://files.digitalcombatsimulator.com/en/files/) — Community missions, liveries, mods, kneeboards, campaigns
-- [Eagle s YouTube](https://www.youtube.com/@EaglesTV) — Trailers, dev updates, and tutorials from ED
+- [Eagle s YouTube](https://www.youtube.com/@EagleDynamicsTV) — Trailers, dev updates, and tutorials from ED
 
 ---
 
@@ -339,7 +339,7 @@ DCS World ships with two permanently free aircraft and two free terrains, Caucas
 - [OpenKneeboard](https://openkneeboard.com/) — See Kneeboard & Overlays; essential in-headset kneeboard overlay with tablet-pen support
 - [OpenXR API Layers GUI](https://github.com/fredemmott/OpenXR-API-Layers-GUI) — View, enable, disable and reorder OpenXR API layers; flags broken or conflicting ones (★85)
 - [Reshade VREM2](https://github.com/lefufu/DCS-world-reshade-VREM2) — DCS sharpening and visual enhancement Reshade addon; integrity-check safe
-- [VectorXR](https://github.com/DienerTech/vectorxr) — OpenXR layer with stereo depth, head-pivot and quad-views foveated rendering, plus per-app profiles (★51)
+- [VectorXR](https://github.com/DienerTech/vectorxr) — OpenXR layer with stereo depth, head-pivot and quad-views foveated rendering, plus per-app profiles (★283)
 - [VRLowdown — DCS on Meta Quest](https://vrlowdown.com/dcs-world-quest-2/) — DCS setup guide for Meta Quest (Air Link, Virtual Desktop, optimizations)
 
 ### Peripherals
@@ -425,9 +425,9 @@ Community content mods (flyable aircraft, AI units, weapons, sounds). For mods w
 - [F/A-18C Modern MPD](https://files.digitalcombatsimulator.com/en/files/3336864/) — Modernized Hornet MPDs: white symbology, color-coded SA and radar tracks, colored HSI, optional JHMCS II
 - [Flaming Cliffs: Clickable Cockpits Continued](https://github.com/TicTac-93/FC-Clickable-Cockpits-Continued) — Basic clickable cockpits for all Flaming Cliffs and FC24 aircraft; passes integrity check (★27)
 - [MH-60R Seahawk (Tanuki44)](https://forum.dcs.world/topic/385987-mh-60r-update-v4x/) — Free flyable MH-60R with sonobuoys, dipping sonar and anti-submarine warfare systems
-- [Modern F-15E Mod](https://github.com/65thhaack/Modern-F15E-Mod) — Adds a SIT page and an HMD to the DCS F-15E Strike Eagle (★37)
+- [Modern F-15E Mod](https://github.com/65thhaack/Modern-F15E-Mod) — Adds a SIT page and an HMD to the DCS F-15E Strike Eagle (★52)
 - [OV-10A Bronco (Split Air)](https://forum.dcs.world/topic/307951-ov-10a-bronco-mod-by-split-air-teamand-more/) — Free flyable OV-10A light-attack and FAC aircraft; Split Air stopped development in 2026 after final hotfixes
-- [Saab SK60 Mod (BAAS Dynamic)](https://github.com/BAAS-Dynamic/DCS-SK60-Mod) — Free flyable Saab 105/SK60 jet trainer with EFM, NS430 navigation, EADI/EHSI and basic weapons (★53)
+- [Saab SK60 Mod (BAAS Dynamic)](https://github.com/BAAS-Dynamic/DCS-SK60-Mod) — Free flyable Saab 105/SK60 jet trainer with EFM, NS430 navigation, EADI/EHSI and basic weapons (★68)
 - [Su-30 Community Mod](https://forum.dcs.world/topic/247098-dcs-su-30mk-mod/) — Free flyable Su-30 family (MKI, MKA, SM) with custom EFM and an optional Cockpit Weapon System (CWS) add-on
 - [The Concorde](https://forum.dcs.world/topic/326601-the-concorde) `[inactive]` — Free flyable Concorde mod; OvGME and Saved Games ready
 - [UH-60L Black Hawk Mod](https://forum.dcs.world/topic/293813-uh-60l-black-hawk-mod-official-thread/) — Free flyable UH-60L with clickable cockpit, cargo hauling and an armed Direct Action Penetrator variant
